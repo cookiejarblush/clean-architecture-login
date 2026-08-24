@@ -8,4 +8,6 @@ namespace clean_architecture_login.Application.Interfaces;
 public interface IUserRepository
 {
     User? GetByEmail(string email);
+    int GetNextId();
+    void Add(User user);
 }

@@ -25,4 +25,14 @@ public class InMemoryUserRepository : IUserRepository
             )
         );
     }
+
+    public int GetNextId()
+    {
+        return _users.Count + 1;
+    }
+
+    public void Add(User user)
+    {
+        _users.Add(user);
+    }
 }
