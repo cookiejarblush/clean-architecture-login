@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="clean-architecture-login.Application/clean-architecture-login.Application.csproj" />
+  <Project Path="clean-architecture-login.Domain/clean-architecture-login.Domain.csproj" />
+  <Project Path="clean-architecture-login.Infrastructure/clean-architecture-login.Infrastructure.csproj" />
+  <Project Path="clean-architecture-login/clean-architecture-login.Console.csproj" />
+</Solution>

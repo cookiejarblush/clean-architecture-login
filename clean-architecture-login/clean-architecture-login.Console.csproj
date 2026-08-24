@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>clean_architecture_login</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\clean-architecture-login.Application\clean-architecture-login.Application.csproj" />
+    <ProjectReference Include="..\clean-architecture-login.Domain\clean-architecture-login.Domain.csproj" />
+    <ProjectReference Include="..\clean-architecture-login.Infrastructure\clean-architecture-login.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>
